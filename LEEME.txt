@@ -1,0 +1,21 @@
+BOSQUE DE CENIZAS — SITIO WEB ESTÁTICO
+
+Contenido
+- index.html: página completa, adaptable a celular y computadora.
+- assets/: logotipo, visualizaciones del proyecto y video.
+- CNAME: dominio personalizado bosquedecenizas.com.
+
+Publicación gratuita con GitHub Pages
+GitHub Pages permite usar un dominio propio en el plan gratuito cuando el repositorio es público. El dominio sigue renovándose en GoDaddy; no se requiere comprar otro hosting para publicar esta página.
+
+1. Descarga y extrae este ZIP en tu computadora.
+2. En GitHub, crea un repositorio público llamado bosque-de-cenizas.
+3. Carga index.html, CNAME y la carpeta assets (no cargues solo el ZIP).
+4. En el repositorio entra a Settings > Pages. En Build and deployment, elige Deploy from a branch, la rama main y la carpeta /(root); guarda.
+5. En Settings > Pages, en Custom domain, escribe bosquedecenizas.com y guarda. Después activa Enforce HTTPS cuando aparezca disponible.
+6. En Hostinger > DNS Zone de bosquedecenizas.com, conserva los servidores de nombres actuales y configura los registros DNS para GitHub Pages. GitHub indica estos A para el host @: 185.199.108.153, 185.199.109.153, 185.199.110.153 y 185.199.111.153. Para el host www, agrega CNAME apuntando a TU-USUARIO.github.io (sustituye TU-USUARIO por tu usuario real de GitHub). GitHub también publica registros AAAA IPv6 opcionales en su documentación.
+7. Antes de reemplazar algún registro A, AAAA o CNAME existente en Hostinger, revisa si se utiliza para correo u otro servicio; no cambies los servidores de nombres. El DNS puede tardar en actualizarse y el certificado HTTPS puede tardar un poco más en aparecer.
+
+La página incluye los datos de contacto proporcionados: WhatsApp +52 686 602 4554, oficina +52 686 555 6363, daguilar@crematorium.mx, el enlace de Google y el de Google Maps.
+
+Las imágenes se presentan como visualizaciones arquitectónicas del proyecto, no como fotografías de una obra terminada.
